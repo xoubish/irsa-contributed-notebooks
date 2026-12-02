@@ -13,6 +13,8 @@ project:
         #   file: {path/to/notebook.md}
         - title: AGN Selections on a Color SOM
           file: notebooks/euclid/euclid_agn_som.md
+        - title: Hα Lines and NISP Detector Gaps
+          file: notebooks/euclid/euclid_detector_gaps.md
         - title: Forced Photometry
           file: notebooks/euclid/forced_photometry/euclid-forced-photometry.md
           children:
